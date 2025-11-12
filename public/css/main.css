@@ -1,0 +1,80 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+  color: #333;
+}
+
+.card {
+  border-radius: 20px;
+  overflow: hidden;
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+}
+
+.table-modern {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+.table-modern thead {
+  background: linear-gradient(90deg, #42a5f5, #7e57c2);
+  color: white;
+}
+
+.table-modern th,
+.table-modern td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.table-modern tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.table-modern tbody tr:hover {
+  background-color: #e3f2fd;
+  transform: scale(1.01);
+}
+
+.table-modern tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table-modern th:first-child {
+  border-top-left-radius: 15px;
+}
+
+.table-modern th:last-child {
+  border-top-right-radius: 15px;
+}
+
+.gradient-title {
+  background: linear-gradient(90deg, #42a5f5, #7e57c2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+
+#resultado {
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
